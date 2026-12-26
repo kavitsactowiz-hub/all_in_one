@@ -1,0 +1,43 @@
+[
+  {
+    "product_image": {
+      "1x": "https://m.media-amazon.com/images/I/61zFXDCozGL._AC_UY218_.jpg",
+      "2x": "https://m.media-amazon.com/images/I/61zFXDCozGL._AC_UY436_FMwebp_QL65_.jpg",
+      "3x": "https://m.media-amazon.com/images/I/61zFXDCozGL._AC_UY654_FMwebp_QL65_.jpg"
+    },
+    "brand": null,
+    "product_name": "Wonderchef Nutri-blend Activ Mixer Grinder Blender, Smoothie Maker, 500W 22000 RPM 100% Full Copper Motor, 2 Unbreakable Jars, SS Blades, 2 Year Warranty, Recipe book by Chef Sanjeev Kapoor, Red",
+    "product_link": "https://www.amazon.in/dp/B0CRVSFL3T",
+    "price": "1898",
+    "mrp": "4500",
+    "discount": "58",
+    "offers": "Up to 5% back with Amazon Pay ICICI card",
+    "colors": [
+      {
+        "color_name": "Red",
+        "product_link": "https://www.amazon.in/dp/B0CRVSFL3T",
+        "color_code": "853F49"
+      },
+      {
+        "color_name": "Black",
+        "product_link": "https://www.amazon.in/dp/B0D267C6CD",
+        "color_code": "100F14"
+      },
+      {
+        "color_name": "Coral",
+        "product_link": "https://www.amazon.in/dp/B0CRF2W637",
+        "color_code": "F8AAB8"
+      },
+      {
+        "color_name": "Mint",
+        "product_link": "https://www.amazon.in/dp/B0CJLX3WMG",
+        "color_code": "38B9AD"
+      },
+      {
+        "color_name": "Pink",
+        "product_link": "https://www.amazon.in/dp/B0CJMD8QDS",
+        "color_code": "CC4788"
+      }
+    ]
+  }
+]
