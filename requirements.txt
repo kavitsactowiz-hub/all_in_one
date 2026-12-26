@@ -1,5 +1,7 @@
 fastapi>=0.115
 uvicorn[standard]>=0.30
+curl cffi
+parsel
 # Add the libraries your own scripts need below, for example:
 # requests
 # beautifulsoup4
